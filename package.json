@@ -1,5 +1,5 @@
 {
-  "name": "minecraft-mcp-server",
+  "name": "@iflow-mcp/minecraft-mcp-server",
   "version": "1.0.0",
   "main": "dist/bot.js",
   "type": "module",
